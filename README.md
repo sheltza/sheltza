@@ -1,16 +1,28 @@
-## Hi there 👋
+## SHELTZA
 
-<!--
-**sheltza/sheltza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Systems · Automation · Software Engineering
 
-Here are some ideas to get you started:
+We design and build intelligent systems that help businesses automate operations, improve decision-making, and scale with clarity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Core Capabilities
+- Applied Artificial Intelligence
+- Intelligent Automation Systems
+- Custom Software & Platforms
+- Technology & Systems Consulting
+
+---
+
+### Approach
+We focus on practical, scalable, and business-oriented technology — bridging strategy, engineering, and real-world impact.
+
+---
+
+### Focus Areas
+AI-driven workflows · Data systems · Process automation · Scalable architectures
+
+---
+
+🌐 https://sheltza.com  
+📩 contact@sheltza.com
